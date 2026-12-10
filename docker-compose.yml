@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  bedrock-shield-node:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DEPLOYMENT_MODE=SELF_HOSTED_AIRGAPPED
+      - DPDP_COMPLIANCE_STRICT=true
